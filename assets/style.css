@@ -137,3 +137,41 @@ footer{padding:30px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
   .skills b{margin-top:8px}
   .btn{padding:9px 14px;font-size:14.5px}
 }
+
+/* ---- v3: hero with the film at first glance ---- */
+.hero3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);column-gap:44px;
+  grid-template-areas:"who film" "head film" "lead film" "cta film" "stack film";align-items:start}
+.hero3 .who{grid-area:who;display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.hero3 .avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 16px rgba(15,23,42,.14)}
+.hero3 .name{font-weight:700;color:var(--ink);font-size:18px;line-height:1.2}
+.hero3 .head{grid-area:head;font-size:40px;margin:4px 0 14px}
+.hero3 .film{grid-area:film;align-self:center}
+.hero3 .lead-block{grid-area:lead}
+.hero3 .lead{font-size:17px;margin:0 0 10px}
+.hero3 .cta{grid-area:cta;margin-top:14px}
+.hero3 .stack{grid-area:stack}
+.film .video{border-radius:14px}
+.film .caption{font-size:14.5px;color:var(--body);margin-top:10px;line-height:1.5}
+
+/* ---- v3: "Open to" as a plain list ---- */
+.split{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+.muted{color:var(--muted);margin:6px 0 0;font-size:16px}
+.role-list{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid var(--line)}
+.role-list li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:14px 2px;border-bottom:1px solid var(--line)}
+.role-list .r{color:var(--ink);font-weight:600;font-size:17.5px}
+.role-list .d{color:var(--muted);font-size:15px;text-align:right}
+.where{margin:22px 0 0;color:var(--body);font-size:16px}
+
+@media (max-width:860px){
+  .hero3{grid-template-columns:1fr;grid-template-areas:"who" "head" "film" "lead" "cta" "stack"}
+  .hero3 .film{margin:4px 0 18px}
+  .split{grid-template-columns:1fr;gap:14px}
+}
+@media (max-width:640px){
+  .hero3 .head{font-size:30px}
+  .role-list li{flex-direction:column;gap:2px}
+  .role-list .d{text-align:left}
+}
+.hero3{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.hero3 .head{font-size:36px}
+@media (max-width:640px){ .hero3 .head{font-size:29px} }
