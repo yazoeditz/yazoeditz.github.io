@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real-time sign language detection — Yousef Haytham</title>
+<meta name="description" content="Real-time American and Arabic sign language detection with MediaPipe, OpenCV and TensorFlow Lite. Best Project Award, Introduction to AI, 2024.">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="me" href="../">Yousef Haytham</a>
+  <div class="links"><a href="../#work">All work</a><a href="../#contact">Contact</a><a class="pill" href="../Yousef_Haytham_Resume.pdf" download>Resume</a></div>
+</div></nav>
+
+<main class="wrap">
+  <a class="crumb" href="../#work">← All work</a>
+  <div class="p-head">
+    <div class="kicker"><i></i>University project · Dec 2024</div>
+    <h1 class="serif">Real-time sign language detection (ASL &amp; Arabic)</h1>
+    <p class="lead">Point a webcam at a hand and it reads the sign live, for both American and Arabic sign language. Built for the Introduction to AI course, where it won the Best Project Award.</p>
+    <div class="facts">
+      <div class="fact"><div class="k">Course</div><div class="v">Introduction to AI</div></div>
+      <div class="fact"><div class="k">Result</div><div class="v">Best Project Award</div></div>
+      <div class="fact"><div class="k">Languages</div><div class="v">ASL + ArSL</div></div>
+      <div class="fact"><div class="k">Code</div><div class="v"><a href="https://github.com/yazoeditz/hand-gesture-recognition-mediapipe" target="_blank" rel="noopener">GitHub</a></div></div>
+    </div>
+  </div>
+
+  <div class="prose">
+    <h2 class="serif" style="margin-top:0">How it works</h2>
+    <ul>
+      <li>MediaPipe finds 21 hand landmarks in each camera frame; OpenCV handles capture and drawing.</li>
+      <li>The landmarks feed a small five-layer TensorFlow Lite classifier, which keeps it fast enough for live video on a laptop.</li>
+      <li>A Flask app serves it so it runs in the browser.</li>
+      <li>I extended an open-source hand-gesture base (by kinivi) to cover American and Arabic sign language.</li>
+    </ul>
+    <h2 class="serif">Stack</h2>
+    <div class="tags"><span>Python</span><span>MediaPipe</span><span>OpenCV</span><span>TensorFlow Lite</span><span>Flask</span></div>
+  </div>
+
+  <div class="next"><a href="eshara.html">← Eshara</a><a href="echosense.html">Back to EchoSense →</a></div>
+</main>
+<footer><div class="wrap">© 2026 Yousef Haytham · <a href="mailto:yazoeditz@gmail.com">yazoeditz@gmail.com</a></div></footer>
+</body>
+</html>
