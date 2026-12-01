@@ -1,3 +1,3 @@
 # yazoeditz.github.io
 
-Personal site of Yousef Haytham, software engineer (mobile and on-device AI).
+This address now forwards to https://yousefhaytham.github.io (Yousef Haytham's portfolio).
